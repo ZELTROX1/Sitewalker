@@ -1,0 +1,12 @@
+[project]
+name = "Sitewalker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bs4>=0.0.2",
+    "lxml>=6.0.2",
+    "readability-lxml>=0.8.4.1",
+    "scrapy>=2.13.3",
+]
